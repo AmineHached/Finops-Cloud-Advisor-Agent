@@ -5,3 +5,4 @@ faiss_index/
 *.pyo
 *.pyd
 .DS_Store
+.venv/
