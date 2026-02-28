@@ -1,0 +1,16 @@
+python-dotenv
+langchain-classic
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+duckduckgo-search
+faiss-cpu
+requests
+langchain
+sentence-transformers
+pandas
+matplotlib
+plotly
+ipykernel
+Pillow
+kaleido
